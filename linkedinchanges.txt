@@ -1,0 +1,67 @@
+headline:
+
+MBA in Data Science & AI/ML  @SRM University | B.Tech CSE grad 2025 @SRKR Engineering College | ML Intern @Yanthraa | Ex-Machine Learning Intern @Henotic Technologies | Python | Java | CPP | ML | DL | NLP | Power BI
+
+
+
+about section:
+
+Hey there, I am Lakshmi Sukadha!
+
+
+
+As a data science enthusiast transitioning from frontend development, I combine statistical analysis, machine learning, and deep learning expertise with web development skills to create impactful, data-driven solutions and interactive visualizations. I am currently pursuing my MBA in Data Science with AI at SRM University, Chennai, further strengthening my analytical and business decision-making skills.
+
+
+
+Here are some of my credentials:
+
+👉 Bachelor of Technology in Computer Science and Engineering, CGPA: 9.22 (SRKR Engineering College)
+
+👉 Pursuing MBA in Data Science with AI (SRM University, Chennai)
+
+👉 Certified in NPTEL Java Programming (Elite), NPTEL Python for Data Science (Elite), NPTEL C++ Programming, AWS Machine Learning Foundations, and HackerRank SQL (3-stars)
+
+👉 Hands-on experience in Machine Learning, Deep Learning, NLP, and Frontend Development (HTML, CSS, JavaScript, React, SQL, Python, Java)
+
+👉 Hackathon participation: Prajwalan 2k23, HACKOVERFLOW-2k23 (SRKR Coding Club), Prajwalan 2k24
+
+👉 Workshops attended: Android Development, Computer Vision, Mobile App Development
+
+
+
+Some of the projects I have worked on are:
+
+→ Voice-Based Multilingual Translator – Built a React-based real-time translator with Speech APIs and multilingual integrations
+
+→ Developmental Dysplasia of Hip– Analyzed X-ray images for classification into Normal and DDH categories
+
+→ Sentiment Analysis on Smartphone Reviews – Applied BiLSTM and CNN models for effective sentiment classification
+
+
+
+I also completed an internship at Yanthraa, where I:
+
+→ Developed AI agents for automation and efficiency
+
+→ Implemented Retrieval Augmented Generation (RAG) techniques for enhanced information retrieval and generation
+
+
+
+I am deeply passionate about solving problems using AI/ML and aspire to build innovative solutions that bridge technology with real-world impact.
+
+
+
+
+
+📩 Get in touch: [kopparthilakshmisukadha30@gmail.com](mailto:kopparthilakshmisukadha30@gmail.com)
+
+🔗 LinkedIn: [linkedin.com/in/kopparthi-lakshmi-sukadha-b092ba26b](https://www.linkedin.com/in/kopparthi-lakshmi-sukadha-b092ba26b/)
+
+💻 GitHub: [github.com/sukadha](https://github.com/sukadha)
+
+
+
+
+
+
